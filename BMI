@@ -1,0 +1,147 @@
+print("Pengukuran Berat Badan dan Tinggi menurut BMI (147-180cm)")
+tinggi = int(input("Masukkan tinggi badan Anda (dalam cm): "))
+berat = int(input("Masukkan berat badan Anda (dalam kg): "))
+
+if (tinggi >= 147) and (tinggi < 149.8):
+    if berat < 41: 
+        print("Kekurangan Berat Badan")
+    elif berat < 54: 
+        print("Berat Badan Sesuai")
+    elif berat < 68: 
+        print("Kelebihan Berat Badan")
+    elif berat < 86: 
+        print ("Obesitas")
+    else: 
+        print("Obesitas Ekstrem")
+
+elif (tinggi >= 149.8) and (tinggi < 152.4):
+    if berat < 45: 
+        print("Kekurangan Berat Badan")
+    elif berat < 59: 
+        print("Berat Badan Sesuai")
+    elif berat < 68: 
+        print("Kelebihan Berat Badan")
+    elif berat < 91: 
+        print ("Obesitas")
+    else: 
+        print("Obesitas Ekstrem")
+        
+elif (tinggi >= 152.4) and (tinggi < 157.4):
+    if berat < 45: 
+        print("Kekurangan Berat Badan")
+    elif berat < 59: 
+        print("Berat Badan Sesuai")
+    elif berat < 72: 
+        print("Kelebihan Berat Badan")
+    elif berat < 95: 
+        print ("Obesitas")
+    else: 
+        print("Obesitas Ekstrem")
+        
+elif (tinggi >= 157.4) and (tinggi < 160):
+    if berat < 50: 
+        print("Kekurangan Berat Badan")
+    elif berat < 64: 
+        print("Berat Badan Sesuai")
+    elif berat < 77: 
+        print("Kelebihan Berat Badan")
+    elif berat < 100: 
+        print ("Obesitas")
+    else: 
+        print("Obesitas Ekstrem")
+        
+elif (tinggi >= 160) and (tinggi < 162.5):
+    if berat < 50: 
+        print("Kekurangan Berat Badan")
+    elif berat < 64: 
+        print("Berat Badan Sesuai")
+    elif berat < 77: 
+        print("Kelebihan Berat Badan")
+    elif berat < 104: 
+        print ("Obesitas")
+    else: 
+        print("Obesitas Ekstrem")
+        
+elif (tinggi >= 162.5) and (tinggi < 165.1):
+    if berat < 50: 
+        print("Kekurangan Berat Badan")
+    elif berat < 68: 
+        print("Berat Badan Sesuai")
+    elif berat < 82: 
+        print("Kelebihan Berat Badan")
+    elif berat < 109: 
+        print ("Obesitas")
+    else: 
+        print("Obesitas Ekstrem")
+        
+elif (tinggi >= 165.1) and (tinggi < 167.6):
+    if berat < 54: 
+        print("Kekurangan Berat Badan")
+    elif berat < 68: 
+        print("Berat Badan Sesuai")
+    elif berat < 82: 
+        print("Kelebihan Berat Badan")
+    elif berat < 109: 
+        print ("Obesitas")
+    else: 
+        print("Obesitas Ekstrem")
+        
+elif (tinggi >= 167.6) and (tinggi < 170.1):
+    if berat < 54: 
+        print("Kekurangan Berat Badan")
+    elif berat < 72: 
+        print("Berat Badan Sesuai")
+    elif berat < 86: 
+        print("Kelebihan Berat Badan")
+    elif berat < 113: 
+        print ("Obesitas")
+    else: 
+        print("Obesitas Ekstrem")
+        
+elif (tinggi >= 170.1) and (tinggi < 172.7):
+    if berat < 54: 
+        print("Kekurangan Berat Badan")
+    elif berat < 72: 
+        print("Berat Badan Sesuai")
+    elif berat < 86: 
+        print("Kelebihan Berat Badan")
+    elif berat < 118: 
+        print ("Obesitas")
+    else: 
+        print("Obesitas Ekstrem")
+        
+elif (tinggi >= 172.7) and (tinggi < 175.2):
+    if berat < 59: 
+        print("Kekurangan Berat Badan")
+    elif berat < 77: 
+        print("Berat Badan Sesuai")
+    elif berat < 91: 
+        print("Kelebihan Berat Badan")
+    elif berat < 118: 
+        print ("Obesitas")
+    else: 
+        print("Obesitas Ekstrem")
+        
+elif (tinggi >= 175.2) and (tinggi < 177.8):
+    if berat < 59: 
+        print("Kekurangan Berat Badan")
+    elif berat < 77: 
+        print("Berat Badan Sesuai")
+    elif berat < 91: 
+        print("Kelebihan Berat Badan")
+    elif berat < 122: 
+        print ("Obesitas")
+    else: 
+        print("Obesitas Ekstrem")
+        
+elif (tinggi >= 177.8) and (tinggi < 180.3):
+    if berat < 59: 
+        print("Kekurangan Berat Badan")
+    elif berat < 82: 
+        print("Berat Badan Sesuai")
+    elif berat < 95: 
+        print("Kelebihan Berat Badan")
+    elif berat < 127: 
+        print ("Obesitas")
+    else: 
+        print("Obesitas Ekstrem")
